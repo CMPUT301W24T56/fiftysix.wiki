@@ -21,6 +21,8 @@ US 01.08.01 As an organizer, I want to see on a map where users are checking in 
 US 01.09.01 As an organizer, I want to see how many times an attendee has checked into an event.
 
 
+
+
 Attendee:
 
 US 02.01.01 As an attendee, I want to quickly check into an event by scanning the provided QR code.
@@ -41,6 +43,8 @@ US 02.06.01 As an attendee, I do not want to login to the app. No username, no p
 
 Both:
 US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.
+
+
 
 Administrator:
 
