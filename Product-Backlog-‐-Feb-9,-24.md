@@ -1,4 +1,5 @@
 Organizer:
+
 US 01.01.01 As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.
 
 US 01.01.02 As an organizer, I want the option to reuse an existing QR code for attendee check-ins.
@@ -21,6 +22,7 @@ US 01.09.01 As an organizer, I want to see how many times an attendee has checke
 
 
 Attendee:
+
 US 02.01.01 As an attendee, I want to quickly check into an event by scanning the provided QR code.
 
 US 02.02.01 As an attendee, I want to upload a profile picture for a more personalized experience.
@@ -41,6 +43,7 @@ Both:
 US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.
 
 Administrator:
+
 US 04.01.01 As an administrator, I want to be able to remove events.
 
 US 04.02.01 As an administrator, I want to be able to remove profiles.
