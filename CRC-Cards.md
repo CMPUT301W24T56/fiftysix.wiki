@@ -22,6 +22,7 @@
 | Event poster to provide visual information to attendees. | Event |
 | Can be created by the event organizer. | Organizer  |
 | Can be viewed by attendee. | Attendee |
+| Images stored/accessed by AdminImages. | AdminImages |
 
 ## CheckInQRCode
 | Responsibilities | Collaborators |
@@ -53,10 +54,11 @@
 ## Profile
 | Responsibilities | Collaborators |
 |---|---|
-| Will deterministically select attendee profile picture based on name |Attendee|
-| Can upload a selected profile Image |---|
+| Will deterministically select attendee profile picture based on name | Attendee |
+| Can upload a selected profile Image | ActiveProfiles |
 | Can update name and contact info |---|
 | Can remove profile picture |---|
+| Profile images stored/accessed by AdminImages. | AdminImages |
 
 ## Geolocation
 | Responsibilities | Collaborators |
