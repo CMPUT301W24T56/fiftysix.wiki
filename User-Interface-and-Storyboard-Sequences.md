@@ -1,3 +1,4 @@
+Note to Prof/TA: We apologize for the very small text, It be fixed for the next part. Accessing the image files through the links allows a bit more zoom.
 ## Story Board Screen Descriptions:
 ![UI Layouts](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIFramed.png)
 Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIFramed.png
