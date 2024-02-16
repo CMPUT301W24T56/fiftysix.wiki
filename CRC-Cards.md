@@ -3,21 +3,33 @@
 ## Event
 | Responsibilities | Collaborators |
 |---|---|
-||---|
- 
+| View the list of attendees who have checked in to the event. |---|
+
+
+## ActiveEvents
+| Responsibilities | Collaborators |
+|---|---|
+| Store all active events |---|
+| Allow browsing of all active events |---|
 
 ## Poster
 | Responsibilities | Collaborators |
-|---|---|
+| event poster to provide visual information to attendees. | Event |
 
 
-## QRCode
+## CheckInQRCode
 | Responsibilities | Collaborators |
 |---|---|
+| Generate a unique QR code for attendee check-ins | Event |
+| Share a generator QR code image to other apps so I can email or update other documents with the QR code. | --- |
 
-## QRCode
+## PromotionQRCode
 | Responsibilities | Collaborators |
-| Generate QRCode |---|
+|---|---|
+| generate a unique promotion QR code that links to the event description and event poster in the app. | Event |
+| --- | Poster |
+
+
 
 ## Geolocation
 | Responsibilities | Collaborators |
@@ -28,7 +40,7 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Display geolocation of attendee admission location | Geolocation |
-| Get saatilite map data from api | --- |
+| Get satellite map data from API | --- |
 
 # Attendee
 
@@ -36,12 +48,13 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Has a profile they can view\edit | profile |
-| Can event details and announcements within the app event | Event |
+| Can View event details and announcements within the app event | Event |
 | Can enable/disable geolocation tracking | Geolocation |
 | Check into an event by scanning the provided QR code | QRCode |
+| Recieve push notifications from event organizers | Notification |
 | Can log in without username or password |---|
-| Recieve push notifications from event organizers |---|
-| View event details and announcements within the app |---|
+
+
 
 ## Profile
 | Responsibilities | Collaborators |
@@ -67,22 +80,28 @@
 ## Notification
 | Responsibilities | Collaborators |
 |---|---|
-| Send notifications | Collaborators |
+| Send notifications to all attendees | Collaborators |
+| Store data regarding notification message | --- |
 
 ## Organizer
 | Responsibilities | Collaborators |
 |---|---|
-| Create a new event and generate a unique QR code for attendee check-ins |---|
+| Create a new event and generate a unique QR code for attendee check-ins | CheckInQRcode |
 | Reuse an existing QR code for attendee check-ins |---|
-| View the list of attendees who have checked in to my event. |---|
-| Send notifications to all attendees through the app. |---|
-| Upload an event poster to provide visual information to attendees. |---|
-| Track real-time attendance and receive alerts for important milestones. |---|
-| Share a generator QR code image to other apps so I can email or update other documents with the QR code. |---|
-| Create a new event and generate a unique promotion QR code that links to the event description and event poster in the app. |---|
-| See on a map where users are checking in from. |---|
-| See how many times an attendee has checked into an event.| ---|
+| View the list of attendees who have checked in to my event. | Event |
+| Send notifications to all attendees through the app. | Notification |
+| Upload an event poster to provide visual information to attendees. | Poster |
+| Share a generator QR code image to other apps so I can email or update other documents with the QR code. | --- |
+| Create a new event and generate a unique promotion QR code that links to the event description and event poster in the app. | PromotionQRCode |
+| View all info from OrganizerEventAttendance | OrganizerEventAttendance |
 
+## OrganizerEventAttendance
+| Responsibilities | Collaborators |
+|---|---|
+| View the list of attendees checked into the current event. | Event |
+| Live update of attendee check-ins, send alerts for certain milestones. | Attendee |
+| See how many times an attendee has checked into an event. |---|
+| See on a map where users are checking in from. | Map |
 
 
 ## Administrator
