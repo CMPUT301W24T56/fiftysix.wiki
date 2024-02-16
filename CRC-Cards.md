@@ -12,35 +12,36 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Store all active events | Event |
-| Allow browsing of all active events |---|
-| Edit and delete events depending on user type |---|
+| Allow browsing of all active events | Attendee |
+| Edit and delete events depending on user type | Organizer |
+|---| Administrator |
 
 ## Poster
 | Responsibilities | Collaborators |
 |---|---|
 | Event poster to provide visual information to attendees. | Event |
-
+| Can be created by the event organizer. | Organizer  |
 
 ## CheckInQRCode
 | Responsibilities | Collaborators |
 |---|---|
 | Generate a unique QR code for attendee check-ins | Event |
-| Scan QR code to check-in to event  | --- |
-| Share a generator QR code image to other apps so I can email or update other documents with the QR code. | --- |
+| Scan QR code to check-in to event  | Organizer  |
+| Share a generator QR code image with other apps so I can email or update other documents with the QR code. | Attendee |
 
 ## PromotionQRCode
 | Responsibilities | Collaborators |
 |---|---|
-| Generate a unique promotion QR code that links to the event description and event poster in the app. | Event |
-| Scan QR code to receive event promotional data | Poster |
-| Share a generator QR code image to other apps so I can email or update other documents with the QR code. | --- |
+| Generate a unique promotion QR code that links to the event description and event poster in the app. | Poster  |
+| Scan QR code to receive event promotional data | Attendee |
+| Share a generator QR code image to other apps so I can email or update other documents with the QR code. | Organizer |
 
 
 ## Geolocation
 | Responsibilities | Collaborators |
 |---|---|
 | Record and store users Goe location data |---|
-| Can enable and disable Geolocation tracking |---|
+| Can enable and disable Geolocation tracking | Attendee |
 
 
 # Attendee
@@ -67,7 +68,7 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Organized database of all active attendee profiles | Profile |
-| Can view all profiles |---|
+| Can view all profiles | Administrator |
 | Can remove selected profiles |---|
 | Can remove selected profile images |---|
 
@@ -79,7 +80,7 @@
 ## Notification
 | Responsibilities | Collaborators |
 |---|---|
-| Send notifications to all attendees, from event organizer | ActiveProfiles |
+| Send notifications to all attendees, from the event organizer | ActiveProfiles |
 | Store data regarding notification messages | Organizer |
 
 ## Organizer
