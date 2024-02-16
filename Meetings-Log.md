@@ -8,3 +8,9 @@ Feb 13, 6:30-7:30pm
 In class meeting
 Members: ALL
 Purpose: Discuss project part 2,
+
+Feb 15, 3:00-4:45pm
+In person
+Members: Tyler, Botsian, Brady
+Purpose: Work on CRC cards - Project part 2
+
