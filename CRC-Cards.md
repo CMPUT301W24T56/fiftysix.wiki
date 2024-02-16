@@ -21,6 +21,7 @@
 |---|---|
 | Event poster to provide visual information to attendees. | Event |
 | Can be created by the event organizer. | Organizer  |
+| Can be viewed by attendee. | Attendee |
 
 ## CheckInQRCode
 | Responsibilities | Collaborators |
@@ -36,13 +37,6 @@
 | Scan QR code to receive event promotional data | Attendee |
 | Share a generator QR code image to other apps so I can email or update other documents with the QR code. | Organizer |
 |---| Event |
-
-## Geolocation
-| Responsibilities | Collaborators |
-|---|---|
-| Record and store users Goe location data |---|
-| Can enable and disable Geolocation tracking | Attendee |
-
 
 # Attendee
 
@@ -64,14 +58,11 @@
 | Can update name and contact info |---|
 | Can remove profile picture |---|
 
-## ActiveProfiles
+## Geolocation
 | Responsibilities | Collaborators |
 |---|---|
-| Organized database of all active attendee profiles | Profile |
-| Can view all profiles | Administrator |
-| Can remove selected profiles |---|
-| Can remove selected profile images |---|
-
+| Record and store users Goe location data | Map |
+| Can enable and disable Geolocation tracking | Attendee |
 
 
 
@@ -118,8 +109,21 @@
 |---|---|
 | Be able to remove events | ActiveEvents |
 | Be able to remove profiles | ActiveProfiles |
-| Be able to remove images |---|
+| Be able to remove images | AdminImages |
 | Be able to browse events |---|
 | Be able to browse profiles |---|
 | Be able to browse images |---|
-                
+
+## AdminImages 
+| Responsibilities | Collaborators |
+|---|---|
+| Database collection of all images on the app | Administrator |
+| Can browse and remove any image |---|   
+
+## ActiveProfiles
+| Responsibilities | Collaborators |
+|---|---|
+| Organized database of all active attendee profiles | Profile |
+| Can view all profiles | Administrator |
+| Can remove selected profiles |---|
+    
