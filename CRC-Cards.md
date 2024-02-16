@@ -24,6 +24,7 @@
 | Can be created by the event organizer. | Organizer  |
 | Can be viewed by attendee. | Attendee |
 | Images stored/accessed by AdminImages. | AdminImages |
+| Can be viewed by an attendee after scanning QR. | PromotionQRCode |
 
 ## CheckInQRCode
 | Responsibilities | Collaborators |
