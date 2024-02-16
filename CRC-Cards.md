@@ -11,7 +11,7 @@
 ## ActiveEvents
 | Responsibilities | Collaborators |
 |---|---|
-| Store all active events |---|
+| Store all active events | Event |
 | Allow browsing of all active events |---|
 | Edit and delete events depending on user type |---|
 
