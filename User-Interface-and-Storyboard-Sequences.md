@@ -1,1 +1,1 @@
-Wiki_Images/UIFramed.png
+[Wiki_Images/UIFramed.png](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIFramed.png)
