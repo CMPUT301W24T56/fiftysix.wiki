@@ -5,29 +5,32 @@
 |---|---|
 | View the list of attendees who have checked in to the event. |---|
 
-
 ## ActiveEvents
 | Responsibilities | Collaborators |
 |---|---|
 | Store all active events |---|
 | Allow browsing of all active events |---|
+| Edit and delete events depending on user type |---|
 
 ## Poster
 | Responsibilities | Collaborators |
-| event poster to provide visual information to attendees. | Event |
+|---|---|
+| Event poster to provide visual information to attendees. | Event |
 
 
 ## CheckInQRCode
 | Responsibilities | Collaborators |
 |---|---|
 | Generate a unique QR code for attendee check-ins | Event |
+| Scan QR code to check-in to event  | --- |
 | Share a generator QR code image to other apps so I can email or update other documents with the QR code. | --- |
 
 ## PromotionQRCode
 | Responsibilities | Collaborators |
 |---|---|
-| generate a unique promotion QR code that links to the event description and event poster in the app. | Event |
-| --- | Poster |
+| Generate a unique promotion QR code that links to the event description and event poster in the app. | Event |
+| Scan QR code to receive event promotional data | Poster |
+| Share a generator QR code image to other apps so I can email or update other documents with the QR code. | --- |
 
 
 
@@ -35,12 +38,14 @@
 | Responsibilities | Collaborators |
 |---|---|
 | Record and store users Goe location data |---|
+| Can enable and disable Geolocation tracking |---|
 
 ## Map
 | Responsibilities | Collaborators |
 |---|---|
 | Display geolocation of attendee admission location | Geolocation |
 | Get satellite map data from API | --- |
+| Plot geolocation on map | --- |
 
 # Attendee
 
@@ -50,11 +55,9 @@
 | Has a profile they can view\edit | profile |
 | Can View event details and announcements within the app event | Event |
 | Can enable/disable geolocation tracking | Geolocation |
-| Check into an event by scanning the provided QR code | QRCode |
+| Check into an event by scanning the provided QR code | CheckInQRCode |
 | Recieve push notifications from event organizers | Notification |
 | Can log in without username or password |---|
-
-
 
 ## Profile
 | Responsibilities | Collaborators |
@@ -103,6 +106,7 @@
 | See how many times an attendee has checked into an event. |---|
 | See on a map where users are checking in from. | Map |
 
+# Administrator
 
 ## Administrator
 | Responsibilities | Collaborators |
