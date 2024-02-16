@@ -53,7 +53,7 @@
 | Can enable/disable geolocation tracking | Geolocation |
 | Check into an event by scanning the provided QR code | CheckInQRCode |
 | Recieve push notifications from event organizers | Notification |
-| Can log in without username or password |---|
+| Can log in without username or password (Use device ID) |---|
 
 ## Profile
 | Responsibilities | Collaborators |
@@ -79,8 +79,8 @@
 ## Notification
 | Responsibilities | Collaborators |
 |---|---|
-| Send notifications to all attendees | Collaborators |
-| Store data regarding notification message | --- |
+| Send notifications to all attendees, from event organizer | ActiveProfiles |
+| Store data regarding notification messages | Organizer |
 
 ## Organizer
 | Responsibilities | Collaborators |
