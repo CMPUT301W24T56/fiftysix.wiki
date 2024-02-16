@@ -1,9 +1,11 @@
-
+# Used by Multiple User Types (Admin, Attendee, Organizer)
 
 ## Event
 | Responsibilities | Collaborators |
 |---|---|
-| View the list of attendees who have checked in to the event. |---|
+| View and Store event data |---|
+| Creating and editing events permitted for Organizer |---|
+
 
 ## ActiveEvents
 | Responsibilities | Collaborators |
@@ -33,19 +35,12 @@
 | Share a generator QR code image to other apps so I can email or update other documents with the QR code. | --- |
 
 
-
 ## Geolocation
 | Responsibilities | Collaborators |
 |---|---|
 | Record and store users Goe location data |---|
 | Can enable and disable Geolocation tracking |---|
 
-## Map
-| Responsibilities | Collaborators |
-|---|---|
-| Display geolocation of attendee admission location | Geolocation |
-| Get satellite map data from API | --- |
-| Plot geolocation on map | --- |
 
 # Attendee
 
@@ -105,6 +100,13 @@
 | Live update of attendee check-ins, send alerts for certain milestones. | Attendee |
 | See how many times an attendee has checked into an event. |---|
 | See on a map where users are checking in from. | Map |
+
+## Map
+| Responsibilities | Collaborators |
+|---|---|
+| Display geolocation of attendee admission location | Geolocation |
+| Get satellite map data from API | --- |
+| Plot geolocation on map | --- |
 
 # Administrator
 
