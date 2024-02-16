@@ -3,9 +3,10 @@
 ## Event
 | Responsibilities | Collaborators |
 |---|---|
-| View and Store event data |---|
-| Creating and editing events permitted for Organizer |---|
-
+| View and Store event data | Organizer |
+| Creating and editing events permitted for Organizer | Attendee |
+| Keeps track of attendees at the event and who the event organizer is | OrganizerEventAttendance |
+| Event has an admission QR code for attendees to check in | CheckInQRCode |
 
 ## ActiveEvents
 | Responsibilities | Collaborators |
@@ -57,7 +58,7 @@
 ## Profile
 | Responsibilities | Collaborators |
 |---|---|
-| Will deterministically select attendee profile picture based on name |---|
+| Will deterministically select attendee profile picture based on name |Attendee|
 | Can upload a selected profile Image |---|
 | Can update name and contact info |---|
 | Can remove profile picture |---|
@@ -98,15 +99,16 @@
 |---|---|
 | View the list of attendees checked into the current event. | Event |
 | Live update of attendee check-ins, send alerts for certain milestones. | Attendee |
-| See how many times an attendee has checked into an event. |---|
+| See how many times an attendee has checked into an event. | Organizer |
 | See on a map where users are checking in from. | Map |
 
 ## Map
 | Responsibilities | Collaborators |
 |---|---|
-| Display geolocation of attendee admission location | Geolocation |
+| Display geolocation of attendee admission location to Organizer | Attendee |
 | Get satellite map data from API | --- |
-| Plot geolocation on map | --- |
+| Plot geolocation on map | Event |
+|---| Geolocation |
 
 # Administrator
 
