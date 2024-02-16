@@ -7,6 +7,7 @@
 | Creating and editing events permitted for Organizer | Attendee |
 | Keeps track of attendees at the event and who the event organizer is | OrganizerEventAttendance |
 | Event has an admission QR code for attendees to check in | CheckInQRCode |
+| Created events are added to Active events and can be deleted | ActiveEvents |
 
 ## ActiveEvents
 | Responsibilities | Collaborators |
