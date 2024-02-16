@@ -1,12 +1,12 @@
 Welcome to the fiftysix wiki!
 
-Our members include:
+Our members include:\n\n
 
-Arsh
-Rakshit
-Bruce
-Tyler
-Botsian
-Brady
-
+Arsh,\n
+Rakshit,\n
+Bruce,\n
+Tyler,\n
+Botsian,\n
+Brady\n
+\n\n
 Project Part 2
