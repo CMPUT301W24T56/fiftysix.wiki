@@ -65,8 +65,8 @@
 ## Geolocation
 | Responsibilities | Collaborators |
 |---|---|
-| Record and store users Goe location data | Map |
-| Can enable and disable Geolocation tracking | Attendee |
+| Record and store user's geolocation data | Map |
+| Can enable and disable geolocation tracking | Attendee |
 
 
 
@@ -101,10 +101,11 @@
 ## Map
 | Responsibilities | Collaborators |
 |---|---|
-| Display geolocation of attendee admission location to Organizer | Attendee |
-| Get satellite map data from API | --- |
-| Plot geolocation on map | Event |
+| Display geolocation of attendee admission location on a map to the organizer | Attendee |
+| Plot geolocation on map | OrganizerEventAttendance |
+| --- | Event |
 |---| Geolocation |
+|---| Organizer |
 
 # Administrator
 
