@@ -35,7 +35,7 @@
 | Generate a unique promotion QR code that links to the event description and event poster in the app. | Poster  |
 | Scan QR code to receive event promotional data | Attendee |
 | Share a generator QR code image to other apps so I can email or update other documents with the QR code. | Organizer |
-
+|---| Event |
 
 ## Geolocation
 | Responsibilities | Collaborators |
