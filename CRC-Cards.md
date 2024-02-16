@@ -113,8 +113,8 @@
 ## Administrator
 | Responsibilities | Collaborators |
 |---|---|
-| Be able to remove events |---|
-| Be able to remove profiles |---|
+| Be able to remove events | ActiveEvents |
+| Be able to remove profiles | ActiveProfiles |
 | Be able to remove images |---|
 | Be able to browse events |---|
 | Be able to browse profiles |---|
