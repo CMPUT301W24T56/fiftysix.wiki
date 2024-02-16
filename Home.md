@@ -1,6 +1,6 @@
 Welcome to the fiftysix wiki!
 
-Our members include:\n\n
+Our members include:
 
 Arsh,
 Rakshit,
