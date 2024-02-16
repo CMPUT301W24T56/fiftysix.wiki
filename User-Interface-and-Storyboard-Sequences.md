@@ -1,4 +1,6 @@
 ## Story Board Screen Descriptions:
 ![UI Layouts](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIFramed.png)
 ## Story Board Flows:
-![UI StoryBoard](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardFramed.png)
+![UI StoryBoard Admin](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAdmin.png)
+![UI StoryBoard Organizer](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardOrganizer.png)
+![UI StoryBoard Attendee](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAttendee.png)
