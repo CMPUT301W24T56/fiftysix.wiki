@@ -20,7 +20,13 @@ Purpose: Work on CRC cards - Project part 2
 
 Feb 16, 9:30 
 google meet online meeting 
-purpose: discussing the half way checkpoint and how we need to implement those. discussing which user stories we need to implement. 
+Members - Arsh, Brady, Tyler, Bostian, Wren, Rakshit
+Purpose: discussing the half way checkpoint and how we need to implement those. discussing which user stories we need to implement. 
+         what things we need to be crosscheck with the client. how he wants to access those functionalities. how we want store the data in 
+         databases in a way its easier for everyone to access information to each and every detail. 
+
+
+
 
 
 
