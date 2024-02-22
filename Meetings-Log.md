@@ -18,3 +18,9 @@ In person
 Members: Tyler, Botsian, Brady
 Purpose: Work on CRC cards - Project part 2
 
+Feb 16, 9:30 
+google meet online meeting 
+purpose: discussing the half way checkpoint and how we need to implement those. discussing which user stories we need to implement. 
+
+
+
