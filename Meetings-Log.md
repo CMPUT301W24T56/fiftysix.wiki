@@ -27,6 +27,12 @@ Purpose: discussing the half way checkpoint and how we need to implement those. 
 
 
 
+MARCH 12, 5:30 
+in person meeting 
+Members - Arsh , Brady , Rakshit, Bostian, Wren, Tyer
+Purpose: performing the demo of the App to the TA. We had a general meetig with the TA where he asked which user stories were done by which.  person. After the demo Our group Stayed till 8 in the LAB discussing who wants to work on which user story. we planned our weekly sprint in the very end deciding by what time we should finish most of the project work. 
 
-
-
+MARCH 19, 6:00 
+in person meeting 
+members- Arsh, Brady , Rakshit, Bruce
+Purpose: Having discussion with charlie regarding the admin user stories , adding and deleting user profile and images. If the Admin can browse events and see the details of the event. All the people discussed the problems they were facing in their parts with the team and charlie. 
