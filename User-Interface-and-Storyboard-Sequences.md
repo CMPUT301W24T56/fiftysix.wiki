@@ -8,8 +8,8 @@ Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIFr
 ![UI StoryBoard Admin](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAdmin.png)
 Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAdmin.png
 
-![UI StoryBoard Organizer](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/OrganizerStoryboard.png)
-Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/OrganizerStoryboard.png
+![UI StoryBoard Organizer](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/OrganizerStoryBoard.png)
+Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/OrganizerStoryBoard.png
 
 ![UI StoryBoard Attendee](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAttendee.png)
 Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAttendee.png
