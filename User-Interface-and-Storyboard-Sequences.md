@@ -5,13 +5,14 @@ Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIFr
 
 ## Story Board Flows:
 
-![UI StoryBoard Admin](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAdmin.png)
-Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAdmin.png
-
+# Organizer:
 ![UI StoryBoard Organizer](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/OrganizerStoryBoard.png)
-Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/OrganizerStoryBoard.png
 
+# Attendee:
 ![UI StoryBoard Attendee](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAttendee.png)
-Image link:https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAttendee.png
+
+# Admin:
+![UI StoryBoard Admin](https://github.com/CMPUT301W24T56/fiftysix/blob/main/Wiki_Images/UIStoryBoardAdmin.png)
+
 
 
