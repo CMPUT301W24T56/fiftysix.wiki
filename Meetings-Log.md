@@ -47,3 +47,7 @@ in person meeting
 members- Arsh, Brady , Rakshit, Bruce, Tyler
 Purpose: Having discussion with charlie regarding the Testing, and Notifications issues again. All the people discussed the problems they were facing in their parts with the team and charlie. Shared to plans for the week as far as contribution. Tested projector and app for presentations. 
 
+APRIL 8, 5:00 
+in person meeting 
+members- Arsh, Brady , Rakshit
+Purpose: Planning our presentation, practice and deciding who will present what part.
