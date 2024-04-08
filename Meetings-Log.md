@@ -36,3 +36,14 @@ MARCH 19, 6:00
 in person meeting 
 members- Arsh, Brady , Rakshit, Bruce
 Purpose: Having discussion with charlie regarding the admin user stories , adding and deleting user profile and images. If the Admin can browse events and see the details of the event. All the people discussed the problems they were facing in their parts with the team and charlie. 
+
+MARCH 26, 6:00 
+in person meeting 
+members- Arsh, Brady , Rakshit, Bruce
+Purpose: Having discussion with charlie regarding the Testing, Notifications, and Milestons. All the people discussed the problems they were facing in their parts with the team and charlie. Shared to plans for the week as far as contribution.
+
+APRIL 2, 6:00 
+in person meeting 
+members- Arsh, Brady , Rakshit, Bruce, Tyler
+Purpose: Having discussion with charlie regarding the Testing, and Notifications issues again. All the people discussed the problems they were facing in their parts with the team and charlie. Shared to plans for the week as far as contribution. Tested projector and app for presentations. 
+
