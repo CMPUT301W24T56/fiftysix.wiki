@@ -1,4 +1,4 @@
-Organizer:
+#Organizer:
 
 US 01.01.01 As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.
 
@@ -25,7 +25,7 @@ US 01.09.01 As an organizer, I want to see how many times an attendee has checke
 [New for Part 3] US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.
 
 
-Attendee:
+#Attendee:
 
 US 02.01.01 As an attendee, I want to quickly check into an event by scanning the provided QR code.
 
@@ -50,12 +50,14 @@ US 02.06.01 As an attendee, I do not want to login to the app. No username, no p
 [New for Part 3] US 02.09.01 As an attendee, I want to know what events I signed up for currently and in and in the future.
 
 
-Both:
+
+#Both:
+
 US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.
 
 
 
-Administrator:
+#Administrator:
 
 US 04.01.01 As an administrator, I want to be able to remove events.
 
